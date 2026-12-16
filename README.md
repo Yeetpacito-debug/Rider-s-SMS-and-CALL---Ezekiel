@@ -4,3 +4,4 @@ Rider Connect
 SFD
 RSCE
 Rider-Connect-Public
+ShopeeFood
